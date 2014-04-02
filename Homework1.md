@@ -19,8 +19,8 @@
 [Евгений Николаев](https://github.com/eanikolaev/graph)  
 [Андрей Мельников](https://github.com/Shmelnick/DBMS_hometasks)  
 [Максим Филипенко](https://gist.github.com/prokaktus/bbd7e188e604f2782f0e) + Исправления  
-[b filip](https://github.com/b-filip/sfera_dbms_exercise1)
-[Кульпинов Владимир](https://github.com/vlkulpinov/standart/blob/master/dbms/)
-*Юрий Кемаев* - Файлы - Перезалейте на гитхаб.
-*Максим Новиков* - Файлы - Перезалейте на гитхаб.
-*Кондратьев Михаил* - файлы - Перезалейте на гитхаб.
+[b filip](https://github.com/b-filip/sfera_dbms_exercise1)  
+[Кульпинов Владимир](https://github.com/vlkulpinov/standart/blob/master/dbms/)  
+*Юрий Кемаев* - Файлы - Перезалейте на гитхаб.  
+*Максим Новиков* - Файлы - Перезалейте на гитхаб.  
+*Кондратьев Михаил* - файлы - Перезалейте на гитхаб.  

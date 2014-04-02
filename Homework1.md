@@ -14,6 +14,13 @@
 [Data](https://github.com/kostja/lectures/blob/master/homework1-data.csv)  
 [Results (Google Docs Table)](https://docs.google.com/spreadsheet/ccc?key=0Am-owXfnMcJWdEE0OUQtUzlfaUstR3NUUnVUWGJXUHc#gid=0)  
 
-### Repositories with Results
-
-(Please, edit page and paste your repo down there)
+### Repositories with Results  
+(Please, edit page and paste your repo down there)  
+[Евгений Николаев](https://github.com/eanikolaev/graph)  
+[Андрей Мельников](https://github.com/Shmelnick/DBMS_hometasks)  
+[Максим Филипенко](https://gist.github.com/prokaktus/bbd7e188e604f2782f0e) + Исправления  
+[b filip](https://github.com/b-filip/sfera_dbms_exercise1)
+[Кульпинов Владимир](https://github.com/vlkulpinov/standart/blob/master/dbms/)
+*Юрий Кемаев* - Файлы - Перезалейте на гитхаб.
+*Максим Новиков* - Файлы - Перезалейте на гитхаб.
+*Кондратьев Михаил* - файлы - Перезалейте на гитхаб.

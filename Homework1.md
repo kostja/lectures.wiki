@@ -48,7 +48,7 @@ DELETE FROM workers;
 LOAD DATA LOCAL INFILE '~/homework1-data.csv'
 INTO TABLE worker
 [...];
-#OR
+-- OR
 INSERT INTO workers VALUES
     ([...]),
      [...] ;
@@ -56,20 +56,20 @@ INSERT INTO workers VALUES
 ```
 # Задача <number>
 user@machine:~$ cat <number>.sql
-#Comment to Task <number>
+-- Comment to Task <number>
 DROP PROCEDURE IF EXISTS proc_name_1;
 CREATE PROCEDURE proc_name_1([...])
 BEGIN
     [...]
 END;
-#Example:
-#CALL proc_name_1([...]);
+-- Example:
+-- CALL proc_name_1([...]);
 
 DROP PROCEDURE IF EXISTS proc_name_2;
 CREATE PROCEDURE proc_name_2([...])
 BEGIN
     [...]
 END;
-#Example:
-#CALL proc_name_2([...]);
+-- Example:
+-- CALL proc_name_2([...]);
 ```

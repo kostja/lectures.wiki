@@ -1,3 +1,3 @@
 Welcome to the lectures wiki!
 
-[[Homework1]]
+[[Домашнее задание №1|Homework1]]

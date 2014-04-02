@@ -24,3 +24,52 @@
 *Юрий Кемаев* - Файлы - Перезалейте на гитхаб.  
 *Максим Новиков* - Файлы - Перезалейте на гитхаб.  
 *Кондратьев Михаил* - файлы - Перезалейте на гитхаб.  
+
+### Просьба
+Пожалуйста, разделяйте все ваши sql файлы на 12 штук:
+
+1. Создание схемы
+2. Заполнение массива
+3. С 1 по 10 задачу, каждая задача состоит из хранимой процедуры и примера её использования.
+
+Например, для MySQL:
+```
+# Создание таблицы
+user@machine:~$ cat create_table.sql 
+DROP TABLE IF EXISTS workers;
+CREATE TABLE workers(
+    [...]
+);
+```
+```
+# Заполнение таблицы
+user@machine:~$ cat fill_table.sql 
+DELETE FROM workers;
+LOAD DATA LOCAL INFILE '~/homework1-data.csv'
+INTO TABLE worker
+[...];
+#OR
+INSERT INTO workers VALUES
+    ([...]),
+     [...] ;
+```
+```
+# Задача <number>
+user@machine:~$ cat <number>.sql
+#Comment to Task <number>
+DROP PROCEDURE IF EXISTS proc_name_1;
+CREATE PROCEDURE proc_name_1([...])
+BEGIN
+    [...]
+END;
+#Example:
+#CALL proc_name_1([...]);
+
+DROP PROCEDURE IF EXISTS proc_name_2;
+CREATE PROCEDURE proc_name_2([...])
+BEGIN
+    [...]
+END;
+#Example:
+#CALL proc_name_2([...]);
+```

@@ -22,10 +22,10 @@
 [b filip](https://github.com/b-filip/sfera_dbms_exercise1)  
 [Кульпинов Владимир](https://github.com/vlkulpinov/standart/blob/master/dbms/)  
 [Михаил Кольцов](https://github.com/ItsLastDay/hello)  
-[Максим Новиков](https://bitbucket.org/m_novikov/dbms/)
+[Максим Новиков](https://bitbucket.org/m_novikov/dbms/)  
+[Кондратьев Михаил](https://github.com/archelan/db)
 
 *Юрий Кемаев* - Файлы - Перезалейте на гитхаб.  
-*Кондратьев Михаил* - файлы - Перезалейте на гитхаб.  
 
 ### Просьба
 Пожалуйста, разделяйте все ваши sql файлы на 12 штук:

@@ -24,6 +24,7 @@
 [Михаил Кольцов](https://github.com/ItsLastDay/hello)  
 [Максим Новиков](https://bitbucket.org/m_novikov/dbms/)  
 [Кондратьев Михаил](https://github.com/archelan/db)
+
 [Юрий Кемаев](https://github.com/hbq1/Database_hw1/)
 
 ### Просьба

@@ -35,7 +35,7 @@
 
 Например, для MySQL:
 ```
-# Создание таблицы
+-- Создание таблицы
 user@machine:~$ cat create_table.sql 
 DROP TABLE IF EXISTS workers;
 CREATE TABLE workers(
@@ -43,7 +43,7 @@ CREATE TABLE workers(
 );
 ```
 ```
-# Заполнение таблицы
+-- Заполнение таблицы
 user@machine:~$ cat fill_table.sql 
 DELETE FROM workers;
 LOAD DATA LOCAL INFILE '~/homework1-data.csv'
@@ -55,7 +55,7 @@ INSERT INTO workers VALUES
      [...] ;
 ```
 ```
-# Задача <number>
+-- Задача <number>
 user@machine:~$ cat <number>.sql
 -- Comment to Task <number>
 DROP PROCEDURE IF EXISTS proc_name_1;

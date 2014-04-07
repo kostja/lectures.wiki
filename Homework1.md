@@ -27,6 +27,7 @@
 [Максим Филипенко](https://gist.github.com/prokaktus/bbd7e188e604f2782f0e) + Исправления - Перезалить
 
 [Куликов Владислав] (https://github.com/Rayleg/SMDB/)
+[Тарабан Илья] (https://gist.github.com/Taraban/10070941)
 
 ### Просьба
 Пожалуйста, разделяйте все ваши sql файлы на 12 штук:

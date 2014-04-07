@@ -25,6 +25,7 @@
 [Кондратьев Михаил](https://github.com/archelan/db)  
 [Юрий Кемаев](https://github.com/hbq1/Database_hw1/)  
 [Максим Филипенко](https://gist.github.com/prokaktus/bbd7e188e604f2782f0e) + Исправления - Перезалить
+[Куликов Владиславъ (https://github.com/Rayleg/SMDB)
 
 ### Просьба
 Пожалуйста, разделяйте все ваши sql файлы на 12 штук:

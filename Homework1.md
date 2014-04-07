@@ -18,13 +18,13 @@
 (Please, edit page and paste your repo down there)  
 [Евгений Николаев](https://github.com/eanikolaev/graph)  
 [Андрей Мельников](https://github.com/Shmelnick/DBMS_hometasks)  
-[Максим Филипенко](https://gist.github.com/prokaktus/bbd7e188e604f2782f0e) + Исправления  
 [b filip](https://github.com/b-filip/sfera_dbms_exercise1)  
 [Кульпинов Владимир](https://github.com/vlkulpinov/standart/blob/master/dbms/)  
 [Михаил Кольцов](https://github.com/ItsLastDay/hello)  
 [Максим Новиков](https://bitbucket.org/m_novikov/dbms/)  
 [Кондратьев Михаил](https://github.com/archelan/db)  
-[Юрий Кемаев](https://github.com/hbq1/Database_hw1/)
+[Юрий Кемаев](https://github.com/hbq1/Database_hw1/)  
+[Максим Филипенко](https://gist.github.com/prokaktus/bbd7e188e604f2782f0e) + Исправления - Перезалить
 
 ### Просьба
 Пожалуйста, разделяйте все ваши sql файлы на 12 штук:

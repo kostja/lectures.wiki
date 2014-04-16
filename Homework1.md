@@ -25,7 +25,7 @@
 [Максим Новиков](https://bitbucket.org/m_novikov/dbms/)  
 [Кондратьев Михаил](https://github.com/archelan/db)  
 [Юрий Кемаев](https://github.com/hbq1/Database_hw1/)  
-[Максим Филипенко](https://gist.github.com/prokaktus/bbd7e188e604f2782f0e) + Исправления - Перезалить
+[Максим Филипенко](https://gist.github.com/prokaktus/bbd7e188e604f2782f0e) + Исправления (перезалил, разбив на файлы)
 
 [Куликов Владислав] (https://github.com/Rayleg/SMDB/)
 

@@ -20,18 +20,14 @@
 [Андрей Мельников](https://github.com/Shmelnick/DBMS_hometasks)  
 [b filip](https://github.com/b-filip/sfera_dbms_exercise1)  
 [Кульпинов Владимир](https://github.com/vlkulpinov/standart/blob/master/dbms/)  
-[Михаил Кольцов](https://github.com/ItsLastDay/hello)  (+Исправления: добавил создание таблицы)
-
+[Михаил Кольцов](https://github.com/ItsLastDay/hello)  
 [Максим Новиков](https://bitbucket.org/m_novikov/dbms/)  
 [Кондратьев Михаил](https://github.com/archelan/db)  
 [Юрий Кемаев](https://github.com/hbq1/Database_hw1/)  
-[Максим Филипенко](https://gist.github.com/prokaktus/bbd7e188e604f2782f0e) + Исправления (перезалил, разбив на файлы)
-
-[Куликов Владислав] (https://github.com/Rayleg/SMDB/)
-
-[Тарабан Илья] (https://gist.github.com/Taraban/10070941)
-
-[Медведев Даниил] (https://github.com/medvdanil/sql)
+[Максим Филипенко](https://gist.github.com/prokaktus/bbd7e188e604f2782f0e)  
+[Куликов Владислав] (https://github.com/Rayleg/SMDB/)  
+[Тарабан Илья] (https://gist.github.com/Taraban/10070941)  
+[Медведев Даниил] (https://github.com/medvdanil/sql)  
 
 ### Просьба
 Пожалуйста, разделяйте все ваши sql файлы на 12 штук:

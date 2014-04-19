@@ -1,4 +1,4 @@
-### Homework 3
+### Homework 2
 Нужно реализовать cache-oblivious сортировку FunnelSort.
 
 ### Whitepapers

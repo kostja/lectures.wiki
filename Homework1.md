@@ -20,7 +20,7 @@
 [Андрей Мельников](https://github.com/Shmelnick/DBMS_hometasks)  
 [b filip](https://github.com/b-filip/sfera_dbms_exercise1)  
 [Кульпинов Владимир](https://github.com/vlkulpinov/standart/blob/master/dbms/)  
-[Михаил Кольцов](https://github.com/ItsLastDay/hello)  (добавил создание таблицы)
+[Михаил Кольцов](https://github.com/ItsLastDay/hello)  (+Исправления: добавил создание таблицы)
 
 [Максим Новиков](https://bitbucket.org/m_novikov/dbms/)  
 [Кондратьев Михаил](https://github.com/archelan/db)  

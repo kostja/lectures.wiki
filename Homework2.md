@@ -14,8 +14,7 @@
 
 ### Repositories with Results
 
-[Максим Филипенко](https://github.com/prokaktus/funnelsort)
-
+[Максим Филипенко](https://github.com/prokaktus/funnelsort)  
 [Евгений Николаев](https://github.com/eanikolaev/funnelsort)
 
 ### Примечание 0

@@ -28,6 +28,7 @@
 [Куликов Владислав] (https://github.com/Rayleg/SMDB/)  
 [Тарабан Илья] (https://gist.github.com/Taraban/10070941)  
 [Медведев Даниил] (https://github.com/medvdanil/sql)  
+[Ислам Алибеков] (https://github.com/ialibekov/dbms)
 
 ### Просьба
 Пожалуйста, разделяйте все ваши sql файлы на 12 штук:

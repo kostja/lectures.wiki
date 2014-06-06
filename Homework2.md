@@ -16,7 +16,7 @@
 
 [Максим Филипенко](https://github.com/prokaktus/funnelsort)  
 [Евгений Николаев](https://github.com/eanikolaev/funnelsort)  
-[Кондратьев Михаил](https://github.com/archelan/Funnel)(ninjakote@gmail.com) 
+[Кондратьев Михаил](https://github.com/archelan/Funnel)(ninjakote@gmail.com)  
 [Андрей Мельников](https://github.com/Shmelnick/Funnelsort)
 
 ### Примечание 0

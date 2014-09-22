@@ -35,15 +35,15 @@ Examples for Mempool (BDB):
 
 .. code-block:: c
  
-	 MPOOL *mpool_open(DBT *key, int fd, pgno_t pagesize, pgno_t maxcache);
-	 void mpool_filter(MPOOL *mp, void (*pgin)(void *, pgno_t, void *),
-	                   void (*pgout)(void *, pgno_t, void *),
-	                   void *pgcookie);
-	 void *mpool_new(MPOOL *mp, pgno_t *pgnoaddr);
-	 void *mpool_get(MPOOL *mp, pgno_t pgno, unsigned int flags);
-	 int mpool_put(MPOOL *mp, void *pgaddr, unsigned int flags);
-	 int mpool_sync(MPOOL *mp);
-	 int mpool_close(MPOOL *mp);
+	 MPOOL *mpool_open  (DBT *key, int fd, pgno_t pagesize, pgno_t maxcache);
+	 void   mpool_filter(MPOOL *mp, void (*pgin)(void *, pgno_t, void *),
+	                     void (*pgout)(void *, pgno_t, void *),
+	                     void *pgcookie);
+	 void  *mpool_new   (MPOOL *mp, pgno_t *pgnoaddr);
+	 void  *mpool_get   (MPOOL *mp, pgno_t pgno, unsigned int flags);
+	 int    mpool_put   (MPOOL *mp, void *pgaddr, unsigned int flags);
+	 int    mpool_sync  (MPOOL *mp);
+	 int    mpool_close (MPOOL *mp);
 
 Suggestion: Create base for key scanning/iteration.
 

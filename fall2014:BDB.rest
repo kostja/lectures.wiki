@@ -14,11 +14,11 @@ In the end your library must have this DB API:
 	    int (*get)(const DB *db, DBT *key, DBT *data);
 	    int (*put)(const DB *db, DBT *key, const DBT *data);
 	    int (*sync)(const DB *db);
-	} DB;
+	} DB; /* Need for supporting multiple backends (HASH/BTREE) */
 
 	DB *dbopen(const char *file);
 
-Examples for BTree (BDB):
+Examples for BTree API (BDB):
 
 .. code-block:: c
 
@@ -31,21 +31,26 @@ Examples for BTree (BDB):
 	    int        (*compare)(const DBT* key1, const DBT *key2); /* Compare function */
 	} BTREEINFO;
 
-Examples for Mempool (BDB):
+Examples for Mempool API (BDB):
 
 .. code-block:: c
+         
+	typedef size_t pgno_t;
  
-	 MPOOL *mpool_open  (DBT *key, int fd, pgno_t pagesize, pgno_t maxcache);
-	 void   mpool_filter(MPOOL *mp, void (*pgin)(void *, pgno_t, void *),
-	                     void (*pgout)(void *, pgno_t, void *),
-	                     void *pgcookie);
-	 void  *mpool_new   (MPOOL *mp, pgno_t *pgnoaddr);
-	 void  *mpool_get   (MPOOL *mp, pgno_t pgno, unsigned int flags);
-	 int    mpool_put   (MPOOL *mp, void *pgaddr, unsigned int flags);
-	 int    mpool_sync  (MPOOL *mp);
-	 int    mpool_close (MPOOL *mp);
+	MPOOL *mpool_open  (DBT *key, int fd, pgno_t pagesize, pgno_t maxcache);
+	void   mpool_filter(MPOOL *mp, void (*pgin)(void *, pgno_t, void *),
+	                    void (*pgout)(void *, pgno_t, void *),
+	                    void *pgcookie);
+	void  *mpool_new   (MPOOL *mp, pgno_t *pgnoaddr);
+	void  *mpool_get   (MPOOL *mp, pgno_t pgno, unsigned int flags);
+	int    mpool_put   (MPOOL *mp, void *pgaddr, unsigned int flags);
+	int    mpool_sync  (MPOOL *mp);
+	int    mpool_close (MPOOL *mp);
 
 Suggestion: Create base for key scanning/iteration.
+
+Requires  : Header with DB API (db.h) + *.c/*.h library files + Makefile (make so -> libdb.so)
+Requires  : Linux
 
 TO READ:
 `LIBTP: Portable, Modular Transactions for UNIX <http://db.cs.berkeley.edu/papers/ERL-M92-02.pdf>`_ by *Seltzer, Olson*

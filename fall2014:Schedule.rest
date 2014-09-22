@@ -18,7 +18,7 @@
    Литература:
 
    * `The input/output complexity of sorting and related problems <http://bigbe.su/lectures/2014/01.1.pdf>`_ by *Aggarwal, Vitter*
-   * `The Ubiquitous B-tree <http://bigbe.su/lectures/2014/01.2.pdf>`_ by *Comer*
+   * `The Ubiquitous B-tree <http://bigbe.su/lectures/2014/01.2.pdf>`_ by *Douglas Comer*
    * `Data Structures and Algorithms for Big Databases <http://bigbe.su/lectures/2014/01.3.pdf>`_ by *Bender, Kuszmaul*
 
 2. Современные специализированные алгоритмы хранения данных в двухуровневой памяти (2)
@@ -38,7 +38,7 @@
    * `The Log-Structured Merge-Tree (LSM-Tree) <http://bigbe.su/lectures/2014/02.2.pdf>`_ by *O'Neil, Cheng ..*
    * `Cache-Oblivious Algorithms <http://bigbe.su/lectures/2014/02.3.pdf>`_ by *Harald Prokop*
    * `Cache-Oblivious Streaming B-trees <http://bigbe.su/lectures/2014/02.4.pdf>`_ by *Bender, Farach-Colton, Fineman*
-   * `Space/time trade-offs in hash coding with allowable errors <http://bigbe.su/lectures/2014/02.5.pdf>`_ by *Bloom*
+   * `Space/time trade-offs in hash coding with allowable errors <http://bigbe.su/lectures/2014/02.5.pdf>`_ by *Burton H. Bloom*
 
 3. Кэширование как механизм повышения эффективности системы (3)
    
@@ -118,7 +118,7 @@
 
    Литература:
 
-   * `ARIES: A Transaction Recovery Method Supporting Fine-Granularity Locking and Partial Rollbacks Using Write-Ahead Logging <http://bigbe.su/lectures/2014/07.1.pdf>`_ by *Mohan*
+   * `ARIES: A Transaction Recovery Method Supporting Fine-Granularity Locking and Partial Rollbacks Using Write-Ahead Logging <http://bigbe.su/lectures/2014/07.1.pdf>`_ by *C. Mohan*
 
 5. Проблемы физического размещения данных при двухуровневом хранении (8)
 

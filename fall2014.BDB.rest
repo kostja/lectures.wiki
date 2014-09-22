@@ -1,3 +1,5 @@
+Requires  : Linux + Header with DB API (db.h) + *.c/*.h library files + Makefile (make so -> libdb.so)
+
 In the end your library must have this DB API:
 
 .. code-block:: c
@@ -48,9 +50,6 @@ Examples for Mempool API (BDB):
 	int    mpool_close (MPOOL *mp);
 
 Suggestion: Create base for key scanning/iteration.
-
-Requires  : Header with DB API (db.h) + *.c/*.h library files + Makefile (make so -> libdb.so)
-Requires  : Linux
 
 TO READ:
 `LIBTP: Portable, Modular Transactions for UNIX <http://db.cs.berkeley.edu/papers/ERL-M92-02.pdf>`_ by *Seltzer, Olson*

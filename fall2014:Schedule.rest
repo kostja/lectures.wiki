@@ -93,7 +93,7 @@
    Литература: 
 
    * `Database Systems. The Complete Book <http://bigbe.su/lectures/2014/05.1.pdf>`_ by *Ullman, Widom ..*
-   * `Transactional Information Systems: Theory, Algorithms, and the Practice of Concurrency Control and Recovery <http://bigbe.su/lectures/2014/05.2.pdf>`_ by *Weikum, Vossen*
+   * **Transactional Information Systems: Theory, Algorithms, and the Practice of Concurrency Control and Recovery** by *Weikum, Vossen*
 
 3. Управление конкурентным доступом к данным на основе иерархии блокировок (6)
 
@@ -249,5 +249,5 @@
    Литература
 
    * `Bigtable: A Distributed Storage System for Structured Data <http://bigbe.su/lectures/2014/16.1.pdf>`_ by *Chand, Dean ..*
-   * `Trees and hierarchies in SQL <http://bigbe.su/lectures/2014/16.2.pdf>`_ by *Joe Celko*
+   * **Trees and hierarchies in SQL** by *Joe Celko*
    * `The Current State of Graph Databases <http://bigbe.su/lectures/2014/16.3.pdf>`_ by *Mike Buerli*

@@ -11,6 +11,7 @@ In the end your library must have this DB API:
 	} DBT;
 
 	typedef struct {
+	    /* Public API */
 	    int (*close)(const DB *db);
 	    int (*del)(const DB *db, const DBT *key);
 	    int (*get)(const DB *db, DBT *key, DBT *data);

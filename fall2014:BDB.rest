@@ -1,0 +1,51 @@
+In the end your library must have this DB API:
+
+.. code-block:: c
+
+	/* check `man dbopen` */
+	typedef struct {
+	     void  *data;
+	     size_t size;
+	} DBT;
+
+	typedef struct {
+	    int (*close)(const DB *db);
+	    int (*del)(const DB *db, const DBT *key);
+	    int (*get)(const DB *db, DBT *key, DBT *data);
+	    int (*put)(const DB *db, DBT *key, const DBT *data);
+	    int (*sync)(const DB *db);
+	} DB;
+
+	DB *dbopen(const char *file);
+
+Examples for BTree (BDB):
+
+.. code-block:: c
+
+	/* check `man btree` */
+	typedef struct {
+	    unsigned int psize;      /* Basically based on Filesystem's block size - 4096 bytes*/
+	    unsigned int cachesize;  /* Size of BTree Cache */
+	    int          maxkeypage; /* Maximum of keys on BTree */
+	    int          minkeypage; /* Based on definition of BTree and BTREEINFO.psize */
+	    int        (*compare)(const DBT* key1, const DBT *key2); /* Compare function */
+	} BTREEINFO;
+
+Examples for Mempool (BDB):
+
+.. code-block:: c
+ 
+	 MPOOL *mpool_open(DBT *key, int fd, pgno_t pagesize, pgno_t maxcache);
+	 void mpool_filter(MPOOL *mp, void (*pgin)(void *, pgno_t, void *),
+	                   void (*pgout)(void *, pgno_t, void *),
+	                   void *pgcookie);
+	 void *mpool_new(MPOOL *mp, pgno_t *pgnoaddr);
+	 void *mpool_get(MPOOL *mp, pgno_t pgno, unsigned int flags);
+	 int mpool_put(MPOOL *mp, void *pgaddr, unsigned int flags);
+	 int mpool_sync(MPOOL *mp);
+	 int mpool_close(MPOOL *mp);
+
+Suggestion: Create base for key scanning/iteration.
+
+TO READ:
+`LIBTP: Portable, Modular Transactions for UNIX <http://db.cs.berkeley.edu/papers/ERL-M92-02.pdf>`_ by *Seltzer, Olson*

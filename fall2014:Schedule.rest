@@ -225,12 +225,12 @@
 
    Литература:
 
-   * Codd, E.F. . A Relational Model of Data for Large Shared Data Banks .
-   * Date, C. J.; Darwen, Hugh . Foundation for future database systems: the third manifesto: a detailed study of the impact of type theory on the relational model of data, including a comprehensive model of type inheritance.
-   * Pramod J. Sadalage, Martin Fowler . NoSQL distilled .
-   * Michael Stonebraker, Samuel Madden, Daniel J. Abadi, Stavros Harizopoulos, Nabil Hachem, Pat Helland . The End of an Architectural Era (It’s Time for a Complete Rewrite) .
-   * Christof Strauch. NoSQL Databases.
-   * Mikael Ronström . Design and Modelling of a Parallel Data Server for Telecom Applications .
+   * `A Relational Model of Data for Large Shared Data Banks <http://bigbe.su/lectures/2014/15.1.pdf>`_ by *Edgar F. Codd*
+   * `Foundation for future database systems: the third manifesto: a detailed study of the impact of type theory on the relational model of data, including a comprehensive model of type inheritance <http://bigbe.su/lectures/2014/15.2.pdf>`_ by *Date, Hugh*.
+   * `NoSQL distilled <http://bigbe.su/lectures/2014/15.3.pdf>`_ by *Martin Fowler*
+   * `The End of an Architectural Era (It’s Time for a Complete Rewrite) <http://bigbe.su/lectures/2014/15.4.pdf>`_ by *Stonebraker, Madden ..*
+   * `NoSQL Databases <http://bigbe.su/lectures/2014/15.5.pdf>`_ by *Christof Strauch*
+   * `Design and Modelling of a Parallel Data Server for Telecom Applications <http://bigbe.su/lectures/2014/15.6.pdf>`_ by *Mikael Ronström*
 
 2. Модели данных в NoSQL. (16)
 
@@ -248,6 +248,6 @@
 
    Литература
 
-   * Fay Chang, Jeffrey Dean, Sanjay Ghemawat, Wilson C. Hsieh, Deborah A. Wallach Mike Burrows, Tushar Chandra, Andrew Fikes, Robert E. Gruber . Bigtable: A Distributed Storage System for Structured Data .
-   * Joe Celko . Trees and hierarchies in SQL .
-   * Mike Buerli . The Current State of Graph Databases .
+   * `Bigtable: A Distributed Storage System for Structured Data <http://bigbe.su/lectures/2014/16.1.pdf>`_ by *Chand, Dean ..*
+   * `Trees and hierarchies in SQL <http://bigbe.su/lectures/2014/16.2.pdf>`_ by *Joe Celko*
+   * `The Current State of Graph Databases <http://bigbe.su/lectures/2014/16.3.pdf>`_ by *Mike Buerli*

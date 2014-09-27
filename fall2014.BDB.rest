@@ -25,9 +25,9 @@ In the end your library must have this DB API:
 	 	/* Maximum on-disk file size */
 	 	/* 512MB by default */
 		size_t db_size;
-		/* Maximum chunk (node/data chunk) size */
+		/* Maximum page (node/data chunk) size */
 		/* 4KB by default */
-		size_t chunk_size;
+		size_t page_size;
 		/* Maximum memory size */
 		/* 16MB by default */
 		size_t mem_size;

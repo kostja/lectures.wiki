@@ -31,7 +31,7 @@ In the end your library must have this DB API:
 		size_t mem_size;
 	} DBC;
 
-	DB *dbcreate(const char *file, const DBC conf);
+	DB *dbcreate(const char *file, const DBC *conf);
 	DB *dbopen  (const char *file); /* Metadata in file */
 
 Examples for BTree API (BDB):

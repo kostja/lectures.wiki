@@ -66,8 +66,9 @@ Examples for Mempool API (BDB):
 Suggestion: Create base for key scanning/iteration.
 
 TO READ:
-`The Ubiquitous B-Tree <http://people.cs.aau.dk/~simas/aalg06/UbiquitBtree.pdf>`_ by *Douglas Comer*
-**Introduction to Algorithms. Third Edition** by *Cormen, Leiserson, Rivest*
-`antirez/otree <https://github.com/antirez/otree>`_
-`LMDB <https://gitorious.org/mdb/mdb/>`_
-`Architecture of BDB <http://www.aosabook.org/en/bdb.html>`_
+* `The Ubiquitous B-Tree <http://people.cs.aau.dk/~simas/aalg06/UbiquitBtree.pdf>`_ by *Douglas Comer*
+* **Introduction to Algorithms. Third Edition** by *Cormen, Leiserson, Rivest*
+* `antirez/otree <https://github.com/antirez/otree>`_
+* `LMDB <https://gitorious.org/mdb/mdb/>`_
+* `Architecture of BDB <http://www.aosabook.org/en/bdb.html>`_
+* `Oracle BDB <http://www.oracle.com/technetwork/database/database-technologies/berkeleydb/overview/index.html>`_

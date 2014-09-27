@@ -75,3 +75,5 @@ TO READ:
 * `LMDB <https://gitorious.org/mdb/mdb/>`_
 * `Architecture of BDB <http://www.aosabook.org/en/bdb.html>`_
 * `Oracle BDB <http://www.oracle.com/technetwork/database/database-technologies/berkeleydb/overview/index.html>`_
+
+* `Initial repo <https://github.com/bigbes/fall14BDB>`_

@@ -53,4 +53,8 @@ Examples for Mempool API (BDB):
 Suggestion: Create base for key scanning/iteration.
 
 TO READ:
-`LIBTP: Portable, Modular Transactions for UNIX <http://db.cs.berkeley.edu/papers/ERL-M92-02.pdf>`_ by *Seltzer, Olson*
+`The Ubiquitous B-Tree <http://people.cs.aau.dk/~simas/aalg06/UbiquitBtree.pdf>`_ by *Douglas Comer*
+**Introduction to Algorithms. Third Edition** by *Cormen, Leiserson, Rivest*
+`antirez/otree <https://github.com/antirez/otree>`_
+`LMDB <https://gitorious.org/mdb/mdb/>`_
+`Architecture of BDB <http://www.aosabook.org/en/bdb.html>`_

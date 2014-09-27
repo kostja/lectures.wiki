@@ -5,21 +5,23 @@ In the end your library must have this DB API:
 .. code-block:: c
 
 	/* check `man dbopen` */
-	typedef struct {
+	struct DBT {
 	     void  *data;
 	     size_t size;
-	} DBT;
+	};
 
-	typedef struct {
+	struct DB{
 	    /* Public API */
-	    int (*close)(const DB *db);
-	    int (*del)(const DB *db, const DBT *key);
-	    int (*get)(const DB *db, DBT *key, DBT *data);
-	    int (*put)(const DB *db, DBT *key, const DBT *data);
-	    int (*sync)(const DB *db);
-	} DB; /* Need for supporting multiple backends (HASH/BTREE) */
+	    int (*close)(const struct DB *db);
+	    int (*del)(const struct DB *db, const struct DBT *key);
+	    int (*get)(const struct DB *db, struct DBT *key, struct DBT *data);
+	    int (*put)(const struct DB *db, struct DBT *key, const struct DBT *data);
+	    int (*sync)(const struct DB *db);
+	    /* Private API */
+	    ...
+	}; /* Need for supporting multiple backends (HASH/BTREE) */
 
-	typedef struct {
+	struct DBC {
 	 	/* Maximum on-disk file size */
 	 	/* 512MB by default */
 		size_t db_size;
@@ -29,10 +31,10 @@ In the end your library must have this DB API:
 		/* Maximum memory size */
 		/* 16MB by default */
 		size_t mem_size;
-	} DBC;
+	};
 
-	DB *dbcreate(const char *file, const DBC *conf);
-	DB *dbopen  (const char *file); /* Metadata in file */
+	struct DB *dbcreate(const char *file, const struct DBC conf);
+	struct DB *dbopen  (const char *file); /* Metadata in file */
 
 Examples for BTree API (BDB):
 

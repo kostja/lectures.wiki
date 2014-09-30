@@ -64,3 +64,9 @@ TO READ:
 * `Oracle BDB <http://www.oracle.com/technetwork/database/database-technologies/berkeleydb/overview/index.html>`_
 
 * `Initial repo <https://github.com/bigbes/fall14BDB>`_
+
+* SQLite BTree Implementation (with description for storage):
+    * `File Format <http://www.sqlite.org/fileformat2.html>`_
+    * `BTree Information <https://github.com/mackyle/sqlite/blob/master/src/btreeInt.h>`_
+    * `BTree Header <https://github.com/mackyle/sqlite/blob/master/src/btree.h>`_
+    * `BTree Implementation <https://github.com/mackyle/sqlite/blob/master/src/btree.c>`_

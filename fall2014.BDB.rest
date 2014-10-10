@@ -16,3 +16,18 @@ TO READ:
     * `BTree Information <https://github.com/mackyle/sqlite/blob/master/src/btreeInt.h>`_
     * `BTree Header <https://github.com/mackyle/sqlite/blob/master/src/btree.h>`_
     * `BTree Implementation <https://github.com/mackyle/sqlite/blob/master/src/btree.c>`_
+
+### Люди, отправившие свои репозитории:
+> https://github.com/AlexandrShcherbakov/B-tree - Щербаков Александр
+> https://github.com/algor512/fall14BDB - Горелов Aлексей
+> https://github.com/andreykoloskov/db-lab1 - Колосков Андрей
+> https://github.com/antongoy/sfera-dbms - Гой Антон
+> https://github.com/Dadrik/BDB - Вашуров Илья
+> https://github.com/Gerold103/DBTree - Шпилевой Владислав
+> https://github.com/grauwolf32/dbase_homework - Кулаков Руслан
+> https://github.com/kirchhoff95/dbms - Кравченко Фёдор
+> https://github.com/n-canter/btree - Шегай Максим
+> https://github.com/ovchinnikov94/btree - Овчинников Дмитрий
+> https://github.com/rudanov/SUBD - Руданов Дмитрий
+> https://github.com/shayakhmetov/sfera-DBMS - Шаяхметов Рим
+> https://github.com/zamotivator/dbms-osipov - Олег

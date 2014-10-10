@@ -17,7 +17,7 @@ TO READ:
     * `BTree Header <https://github.com/mackyle/sqlite/blob/master/src/btree.h>`_
     * `BTree Implementation <https://github.com/mackyle/sqlite/blob/master/src/btree.c>`_
 
-## Люди, отправившие свои репозитории:
+# Люди, отправившие свои репозитории:
 
 * https://github.com/AlexandrShcherbakov/B-tree - Щербаков Александр
 * https://github.com/algor512/fall14BDB - Горелов Aлексей

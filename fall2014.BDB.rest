@@ -32,3 +32,4 @@ TO READ:
 * https://github.com/rudanov/SUBD - Руданов Дмитрий
 * https://github.com/shayakhmetov/sfera-DBMS - Шаяхметов Рим
 * https://github.com/zamotivator/dbms-osipov - Олег
+* https://github.com/madmarble/azaza - Шарапова Анзама

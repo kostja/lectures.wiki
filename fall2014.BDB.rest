@@ -33,3 +33,4 @@ TO READ:
 * https://github.com/shayakhmetov/sfera-DBMS - Шаяхметов Рим
 * https://github.com/zamotivator/dbms-osipov - Олег
 * https://github.com/madmarble/azaza - Шарапова Анзама
+* https://github.com/nurzhan25/dbms-task1/ Сактаганов Нуржан

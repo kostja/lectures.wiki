@@ -1,6 +1,6 @@
 Requires: Linux + Header with DB API (db.h) + *.c/*.h library files + Makefile (make so -> libdb.so)
 
-* `Initial repo <https://github.com/bigbes/fall14BDB>`_ - API Example your library MUST HAVE
+* `Initial repo <http://github.com/bigbes/Technosphere.spring2015.DB>`_ - API Example your library MUST HAVE
 
 TO READ:
 

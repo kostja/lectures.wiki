@@ -7,7 +7,7 @@ Requires: Linux + Header with DB API (db.h) + *.c/*.h library files + Makefile (
 TO READ:
 
 * `The Ubiquitous B-Tree <http://people.cs.aau.dk/~simas/aalg06/UbiquitBtree.pdf>`_ by *Douglas Comer*
-* **Introduction to Algorithms. Third Edition** by *Cormen, Leiserson, Rivest*
+* `Introduction to Algorithms. Third Edition <http://bigb.es/lectures/cormen.pdf>`_ by *Cormen, Leiserson, Rivest*
 * `antirez/otree <https://github.com/antirez/otree>`_
 * `LMDB <https://gitorious.org/mdb/mdb/>`_
 * `Architecture of BDB <http://www.aosabook.org/en/bdb.html>`_

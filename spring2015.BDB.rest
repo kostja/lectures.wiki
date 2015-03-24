@@ -20,3 +20,4 @@ TO READ:
     * `BTree Implementation <https://github.com/mackyle/sqlite/blob/master/src/btree.c>`_
 
 # Люди, отправившие свои репозитории:
+https://github.com/AlBatarina/Technosphere.spring2015.DB

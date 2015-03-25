@@ -27,4 +27,4 @@ TO READ:
 * https://github.com/so-olitary/B-Tree
 * https://github.com/Lnd-stoL/sfera-mail.ru-db
 * https://github.com/notakamilice
-* `https://github.com/danpol/DBMS-in-internet-applications-2015- <Даниил Польковский>`_
+* `Даниил Польковский <https://github.com/danpol/DBMS-in-internet-applications-2015->`_

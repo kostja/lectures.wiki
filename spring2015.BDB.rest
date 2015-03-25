@@ -21,10 +21,10 @@ TO READ:
 
 # Люди, отправившие свои репозитории:
 
-* https://github.com/AlBatarina/Technosphere.spring2015.DB
-* https://github.com/marinae/b-tree
-* https://github.com/mrblondie/BD
-* https://github.com/so-olitary/B-Tree
-* https://github.com/Lnd-stoL/sfera-mail.ru-db
-* https://github.com/notakamilice
-* `Даниил Польковский <https://github.com/danpol/DBMS-in-internet-applications-2015->`_
+* `Батарина Александра <https://github.com/AlBatarina/Technosphere.spring2015.DB>`_
+* `Ермакова Марина <https://github.com/marinae/b-tree>`_
+* `Поликарпов Андрей <https://github.com/mrblondie/BD>`_
+* `Голиков Кирилл <https://github.com/so-olitary/B-Tree>`_
+* `Леонид Столяров <https://github.com/Lnd-stoL/sfera-mail.ru-db>`_
+* `Ендеева Дарья <https://github.com/notakamilice>`_
+* `Польковский Даниил <https://github.com/danpol/DBMS-in-internet-applications-2015->`_

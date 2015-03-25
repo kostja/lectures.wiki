@@ -19,12 +19,14 @@ TO READ:
     * `BTree Header <https://github.com/mackyle/sqlite/blob/master/src/btree.h>`_
     * `BTree Implementation <https://github.com/mackyle/sqlite/blob/master/src/btree.c>`_
 
-# Люди, отправившие свои репозитории:
+=====================================
+ Люди, отправившие свои репозитории:
+=====================================
 
-* `Батарина Александра <https://github.com/AlBatarina/Technosphere.spring2015.DB>`_
-* `Ермакова Марина <https://github.com/marinae/b-tree>`_
-* `Поликарпов Андрей <https://github.com/mrblondie/BD>`_
-* `Голиков Кирилл <https://github.com/so-olitary/B-Tree>`_
-* `Леонид Столяров <https://github.com/Lnd-stoL/sfera-mail.ru-db>`_
-* `Ендеева Дарья <https://github.com/notakamilice>`_
-* `Польковский Даниил <https://github.com/danpol/DBMS-in-internet-applications-2015->`_
+1. `Батарина Александра <https://github.com/AlBatarina/Technosphere.spring2015.DB>`_
+2. `Ермакова Марина <https://github.com/marinae/b-tree>`_
+3. `Поликарпов Андрей <https://github.com/mrblondie/BD>`_
+4. `Голиков Кирилл <https://github.com/so-olitary/B-Tree>`_
+5. `Леонид Столяров <https://github.com/Lnd-stoL/sfera-mail.ru-db>`_
+6. `Ендеева Дарья <https://github.com/notakamilice>`_
+7. `Польковский Даниил <https://github.com/danpol/DBMS-in-internet-applications-2015->`_

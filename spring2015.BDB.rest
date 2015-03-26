@@ -38,3 +38,4 @@ TO READ:
 13. `Бекташев Руслан <https://github.com/ruslanbektashev/techsphere>`_
 14. `Ронжин Дмитрий <https://github.com/Dmitry-Ronzhin/BTree/>`_
 15. `Гайбуллаев Алик <https://github.com/Alick09/Technosphere/tree/master/DBE/p1>`_
+16. `Фельдшеров Святослав <https://github.com/feldsherov/techsphere_DB>`_

@@ -30,3 +30,11 @@ TO READ:
 5. `Леонид Столяров <https://github.com/Lnd-stoL/sfera-mail.ru-db>`_
 6. `Ендеева Дарья <https://github.com/notakamilice>`_
 7. `Польковский Даниил <https://github.com/danpol/DBMS-in-internet-applications-2015->`_
+8. `Струянский Олег <https://github.com/st-oleg/db_techosphere2015>`_
+9. `Навражных Вадим <https://github.com/VadimNvr>`_
+10. `Купляков Денис <https://github.com/DenerKup/technosphereDB>`_
+11. `Гусев Алексей <https://github.com/MAD-GooZe/db-tsmailru>`_
+12. `Долганов Станислав <https://github.com/theacetoace/Technosfera-B-Tree>`_
+13. `Бекташев Руслан <https://github.com/ruslanbektashev/techsphere>`_
+14. `Ронжин Дмитрий <https://github.com/Dmitry-Ronzhin/BTree/>`_
+15. `Гайбуллаев Алик <https://github.com/Alick09/Technosphere/tree/master/DBE/p1>`_
